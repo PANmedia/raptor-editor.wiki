@@ -27,7 +27,7 @@ The `{{link}}` is a token that represents variable content that will be replaced
 
 # Updating an Existing Translation
 1. Download the existing translation file for the language you wish to update. You can see a list of currently available translations here: [Currently available translations](https://github.com/PANmedia/Raptor/tree/master/src/plugins/i18n/locales).
-2. Refer to steps 5-7 of **Creating a New Translation** (above) for information & tips on translating, and instructions for submitting your translation.
+2. Refer to steps 5-8 of **Creating a New Translation** (above) for information & tips on translating, and instructions for submitting your translation.
 
 # Advanced: (Re)Generating a Locale File
 
