@@ -1,5 +1,43 @@
 *We appreciate the time and effort translating requires, and thank you for helping us bring a better content editing experience to more people.*
 
+<h1>Translation Status</h1>
+<table>
+     <thead>
+        <tr>
+            <th>Name</th>
+            <th>Filename</th>
+            <th>Contributors</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+<tbody>
+    <tr>
+        <td>English</td>
+        <td>en.js</td>
+        <td>
+                                            <strong>Raptor</strong> <em>info@raptor-editor.com</em> <a href="http://www.raptor-editor.com/" title="Raptor">http://www.raptor-editor.com/</a>
+                                    </td>
+        <td>100%</td>
+    </tr>
+    <tr>
+        <td>Français</td>
+        <td>fr.js</td>
+        <td>
+                                            <strong>SebCorbin</strong> <em>seb.corbin@gmail.com</em> <a href="https://github.com/SebCorbin/" title="SebCorbin">https://github.com/SebCorbin/</a>
+                                    </td>
+        <td>93%</td>
+    </tr>
+    <tr>
+        <td>简体中文</td>
+        <td>zh_CN.js</td>
+        <td>
+                                            <strong>Raptor</strong> <em>info@raptor-editor.com</em> <a href="http://www.raptor-editor.com/" title="Raptor">http://www.raptor-editor.com/</a>
+                                    </td>
+        <td>15%</td>
+    </tr>
+    </tbody>
+</table>
+
 # Creating a New Translation
 
 1. Download the [English translation file](https://github.com/PANmedia/Raptor/blob/master/src/plugins/i18n/locales/en.js).
