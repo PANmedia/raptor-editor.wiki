@@ -1,6 +1,6 @@
 *We appreciate the time and effort translating requires, and thank you for helping us bring a better content editing experience to more people.*
 
-# [View translation status](http://www.raptor-editor/translation-status)
+# [View translation status](http://www.raptor-editor.com/contributors/translation)
 
 # Creating a New Translation
 
