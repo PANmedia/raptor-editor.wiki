@@ -6,7 +6,8 @@
 
 1. Download the [English translation file](https://github.com/PANmedia/Raptor/blob/master/src/plugins/i18n/locales/en.js).
 2. Open the file in your favourite text editor. It will look something like this:
-```JavaScript
+
+```javascript
 /**
  * @fileOverview English strings file.
  * @author Raptor, info@raptor-editor.com, http://www.raptor-editor.com/
