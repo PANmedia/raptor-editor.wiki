@@ -22,9 +22,7 @@ registerLocale('en', 'English', {
 });
 ```
 3. Change `en` to the language code for the language you wish to translate Raptor into. We use similar locale codes to Java. To find the locale code suitable for your language, browse the [Java Supported Locale](http://docs.oracle.com/javase/1.5.0/docs/guide/intl/locale.doc.html) page.
-4. Change `English` to the name of your language, in your language. For example, if translating Raptor in Simplified Chinese, `English` would be changed to `简体中文`.
-![Translation drop down example](http://www.jquery-raptor.com/images/github-translation-example.jpg)
-
+4. Change `English` to the name of your language, in your language. For example, if translating Raptor in Simplified Chinese, `English` would be changed to `简体中文`. ![Translation drop down example](http://www.jquery-raptor.com/images/github-translation-example.jpg)
 5. Begin translating. Notice that the English translation file consists of pairs of text, encapsulated with `"` and separated by `:`. The **left** item of each pair is the *lookup* key, and should not be modified. To translate Raptor, modify the **right** item for each pair. To use Simplified Chinese as an example again, the `"Bold": "Bold",` pair would be modified changed to `"Bold": "粗体",`.
 6. Some pairs contain a word enclosed with double curly braces, for example: 
 ```JSON
