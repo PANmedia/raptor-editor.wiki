@@ -7,11 +7,16 @@
 1. Download the [English translation file](https://github.com/PANmedia/Raptor/blob/master/src/plugins/i18n/locales/en.js).
 2. Open the file in your favourite text editor. It will look something like this:
 ```JSON
+/**
+ * @fileOverview English strings file.
+ * @author Raptor, info@raptor-editor.com, http://www.raptor-editor.com/
+ */
 registerLocale('en', 'English', {
     "A preview of your embedded object is displayed below.": "A preview of your embedded object is displayed below.",
     "Added link: {{link}}": "Added link: {{link}}",
     "All changes will be lost!": "All changes will be lost!",
-    "Bold": "Bold"
+    "Apply Source": "Apply Source",
+    "Are you sure you want to stop editing?": "Are you sure you want to stop editing?",
     ...
 });
 ```
