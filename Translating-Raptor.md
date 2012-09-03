@@ -2,7 +2,7 @@
 
 # [View translation status](http://www.raptor-editor.com/contributors/translations)
 
-# Translation Process & Tips
+# Creating a new Translation & General Tips
 
  - Download the [English translation file](https://github.com/PANmedia/Raptor/blob/master/src/plugins/i18n/locales/en.js).
  - Open the file in your favourite text editor. It will look something like this:
