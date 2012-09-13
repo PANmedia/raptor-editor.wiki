@@ -30,8 +30,8 @@ registerLocale('en', 'English', {
 ```
 The `{{link}}` is a token that represents variable content that will be replaced by Raptor when it is time to display the given text. Be sure to include these tokens in your translated text.
  - Single quotes must be preceded by a backslash, for example: `'` should be `\'`.
- - When you are done translating, submit your translation to the Raptor team. You may do this either by forking the project, committing your translation and submitting a pull request, or by simply emailing your translation to the team. Send translations to: info@raptor-editor.com, with the subject line `(Language Name) Translation Submission`. Include your name and a URL you'd like your name to link to in the credits (optional).
  - Some pairs will not require translation, for example: `"OK": "OK"`. "OK" is suitable to use for many languages. In these cases, replace the **left** item with `false`, like so: `"OK": false`. 
+ - When you are done translating, submit your translation to the Raptor team. You may do this by forking the project, committing your translation and submitting a pull request. See [contributing to Raptor](https://github.com/PANmedia/Raptor/wiki/Contributing-to-Raptor) for details on this process.
 
 # Updating an Existing Translation
 1. Download the existing translation file for the language you wish to update. You can see a list of currently available translations here: [Currently available translations](https://github.com/PANmedia/Raptor/tree/master/src/plugins/i18n/locales).
