@@ -1,5 +1,3 @@
-# Building and Running from Source
-
 To build and/or run Raptor from source, you need to:
 
  1. Clone the Raptor Builder repository
