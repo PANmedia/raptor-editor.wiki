@@ -1,3 +1,5 @@
+# Building and Running from Source
+
 To build and/or run Raptor from source, you need to:
 
  1. Clone the Raptor Builder repository
@@ -21,7 +23,7 @@ You will also need the follow tools installed, and avalible in your path:
 
 ## Running Examples
 
-If you have Apache, or another server, you can run the examples if the `raptor-build` directory is in you document root. Otherwise you can use the PHP in built server (slower):
+If you have Apache, or anther server, you can run the examples if the `raptor-build` directory is in you document root. Otherwise you can use the PHP in built server (slower):
 
     bin/server
 
@@ -33,7 +35,9 @@ Other examples are listed under:
 
     http://localhost:3000/raptor-example/examples/
 
-***Warning: The examples are not intended to be hosted on a public server as they are not a secure back end implementation for Raptor.***  
+***Warning: The examples are not intended to be hosted on a public server as they are not a secure back end implementation for Raptor.***
+
+To run a downloaded package, place the `raptor.js` file in the packages directory.
 
 ## Building Raptor
 
@@ -52,6 +56,6 @@ Some build command options:
        Default: [-s debug -s strict]
 
     -x Exclude modules
-       Example: [-x "Save REST" -x "Language Menu"] 
+       Example: [-x "Save REST" -x "Language Menu"]
 
 Full build options can be seen in: https://github.com/PANmedia/raptor-build/blob/master/build/build.js
